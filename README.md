@@ -1,5 +1,3 @@
-# Firebase Studio
+Find your rhythm. Build your harmony.
 
-This is a NextJS starter in Firebase Studio.
-
-To get started, take a look at src/app/page.tsx.
+Habitual Harmony is your personal guide to building consistent, positive routines. Track your progress, celebrate your streaks, and transform your life, one small habit at a time.
